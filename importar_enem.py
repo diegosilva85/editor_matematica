@@ -54,7 +54,7 @@ def main():
     args=p.parse_args()
     if args.descobrir:
         with ThreadPoolExecutor(max_workers=3) as pool:
-            provas=[q for grupo in pool.map(descobrir,range(2015,2026)) for q in grupo]
+            provas=[q for grupo in pool.map(descobrir,range(2015,2027)) for q in grupo]
         PASTA.mkdir(parents=True,exist_ok=True)
         (PASTA/'fontes.json').write_text(json.dumps(provas,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         for q in provas:print(q['id'],q['aplicacao'],q['url'],flush=True)
@@ -68,9 +68,16 @@ def main():
         with ThreadPoolExecutor(max_workers=3) as pool:
             arquivos=list(pool.map(baixar,fontes))
         itens=[]
+        anterior=PASTA/'indice.json'
+        revisadas={q['id']:q for q in json.loads(anterior.read_text(encoding='utf-8'))['questoes']
+                   if q.get('revisado')} if anterior.exists() else {}
         for q,path in arquivos:
             q['sha256']=hashlib.sha256(path.read_bytes()).hexdigest()
-            grupo=indexar_prova(q,path);itens.extend(grupo)
+            grupo=indexar_prova(q,path)
+            for item in grupo:
+                if item['id'] in revisadas:
+                    item['conteudos']=revisadas[item['id']]['conteudos'];item['revisado']=True
+            itens.extend(grupo)
             print('Indexado:',q['id'],len(grupo),flush=True)
         salvar_json(PASTA/'indice.json',{'versao':1,'questoes':itens})
         salvar_json(PASTA/'fontes.json',fontes)

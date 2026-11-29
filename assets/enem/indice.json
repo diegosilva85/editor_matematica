@@ -24918,6 +24918,1080 @@
       ],
       "revisado": false,
       "texto_limitado": true
+    },
+    {
+      "id": "2026-regular-136",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 136,
+      "recortes": [
+        {
+          "pagina": 15,
+          "bbox": [
+            26.192,
+            400.585,
+            286.392,
+            669.076
+          ]
+        }
+      ],
+      "texto": "QU ES TÃ O 136 \r\nO comprimento de escala de um violão é dado pela distância, \r\nem polegada, entre o rastilho e a pestana, conforme figura.\r\nA representação decimal desse número é\r\nA 25,40.\r\nB 22,75.\r\nC 21,25.\r\nD 16,50.\r\nE 6,25.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Números e operações"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-137",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 137,
+      "recortes": [
+        {
+          "pagina": 15,
+          "bbox": [
+            26.192,
+            35.141,
+            286.392,
+            399.585
+          ]
+        }
+      ],
+      "texto": "QU ES TÃ O 137 \r\nO preço de venda V de um produto, em real, é dado \r\npela expressão V = (M + F) × (1 + L), em que M e F são, \r\nrespectivamente, os custos dos insumos utilizados e os custos \r\nde fabricação, cuja soma representa o custo total do produto, \r\nem real, e L é o percentual de lucro sobre o custo total com \r\na venda desse produto.\r\nDurante o último ano, M foi 50% superior a F. Para o ano \r\natual, M teve uma redução de 30% e F, um acréscimo de 45%, \r\nambos em relação ao último ano.\r\nPara que o preço de venda V permaneça inalterado, o percentual \r\nde lucro no ano atual, em relação ao do último ano, deverá\r\nA aumentar 15%.\r\nB aumentar 7,5%.\r\nC diminuir 7,5%.\r\nD diminuir 15%.\r\nE manter-se inalterado.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Porcentagem e matemática financeira"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-138",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 138,
+      "recortes": [
+        {
+          "pagina": 15,
+          "bbox": [
+            288.392,
+            319.008,
+            552.592,
+            703.979
+          ]
+        }
+      ],
+      "texto": "QU ES TÃ O 138 \r\nA imagem representa o cupom fiscal fornecido por um \r\nsupermercado a um cliente após a realização de sua compra.\r\nSupermercado Exposto & Cia. Ltda.\r\nAv. dos Impostos, 520 – Cidade Rica\r\nCNPJ: 10.000.000/0000-00\r\nCupom fiscal\r\nR$\r\nLeite 1 L\r\n2 × 3,00 6,00 (5% imposto)\r\nMargarina 250 g\r\n1 × 5,00 5,00 (20% imposto)\r\nRefrigerante 2 L\r\n2 × 8,00 16,00 (25% imposto)\r\nTotal R$ 27,00\r\nPara cada produto, o valor relativo ao imposto é calculado \r\naplicando-se o percentual indicado no cupom sobre o preço \r\npor ele cobrado.\r\nQual é o valor total, em real, correspondente aos impostos \r\npagos nessa compra?\r\nA 2,70\r\nB 3,15\r\nC 4,50\r\nD 5,30\r\nE 5,40",
+      "texto_limitado": false,
+      "conteudos": [
+        "Porcentagem e matemática financeira"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-139",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 139,
+      "recortes": [
+        {
+          "pagina": 15,
+          "bbox": [
+            288.392,
+            35.141,
+            552.592,
+            318.008
+          ]
+        }
+      ],
+      "texto": "QU ES TÃ O 139 \r\nUma cafeteria vende cápsulas de café nas intensidades \r\ntradicional, suave, forte e extraforte. Ela comercializa essas \r\ncápsulas em kits com 12 unidades, contendo:\r\n• pelo menos duas cápsulas de café na intensidade \r\ntradicional e pelo menos uma cápsula de cada uma das \r\ndemais intensidades;\r\n• quantidades iguais de cápsulas de café nas intensidades \r\nsuave e forte.\r\nQuantos kits diferentes podem ser formados?\r\nA 20\r\nB 25\r\nC 36\r\nD 286\r\nE 455",
+      "texto_limitado": false,
+      "conteudos": [
+        "Análise combinatória"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-140",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 140,
+      "recortes": [
+        {
+          "pagina": 16,
+          "bbox": [
+            19.105,
+            313.481,
+            279.305,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 140 \r\nO conceito de grupo sanguíneo se baseia na presença \r\nou ausência de um ou dois antígenos (A e B) na membrana \r\ndos glóbulos vermelhos. Com relação a esses dois antígenos, \r\nhá quatro grupos sanguíneos.\r\n• A: apenas o antígeno A está presente;\r\n• B: apenas o antígeno B está presente;\r\n• AB: ambos os antígenos estão presentes;\r\n• O: nenhum dos antígenos está presente.\r\nAlém dos antígenos A e B, há outro antígeno envolvido, \r\nchamado fator Rh, indicado com o sinal “+” quando está \r\npresente, ou com o sinal “-” quando está ausente. Dessa forma, \r\no grupo sanguíneo de uma pessoa é descrito usando-se letras e \r\no sinal indicador do fator Rh, por exemplo: O+, A+, AB-. Há dois \r\ngrupos sanguíneos que se destacam: AB+, denominado “receptor \r\nuniversal”, que em uma transfusão de sangue a pessoa pode \r\nreceber sangue de qualquer tipo; e O-, denominado “doador \r\nuniversal”, cujo sangue pode ser recebido por qualquer pessoa.\r\nDisponível em: http://saude.hsw.uol.com.br. \r\nAcesso em: 2 mar. 2012 (adaptado).\r\nEm uma cidade, foi realizado um levantamento dos grupos \r\nsanguíneos de todos os moradores, constatando-se que 25% da \r\npopulação apresenta apenas o antígeno tipo A; 25%, apenas o \r\ntipo B e 30%, o tipo AB. Além disso, em cada grupo sanguíneo, \r\na ocorrência do fator Rh+ é de 60%.\r\nA probabilidade de uma pessoa dessa cidade, escolhida ao acaso, \r\nser receptora universal ou doadora universal é\r\nA 0,3.\r\nB 0,26.\r\nC 0,06.\r\nD 0,036.\r\nE 0,0144.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Probabilidade"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-141",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 141,
+      "recortes": [
+        {
+          "pagina": 16,
+          "bbox": [
+            19.105,
+            35.141,
+            279.305,
+            312.481
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 141 \r\nUm usuário de telefonia móvel quer contratar um serviço de \r\ndados 5G e foi informado de que a taxa média de transferência \r\nde dados ofertada nesse serviço é 436 Mb/s. Como ele não \r\nconhecia essa unidade de medida, pesquisou e verificou que \r\nela relaciona duas grandezas.\r\nQual razão entre as grandezas fornece a taxa média de \r\ntransferência de dados?\r\nA volume de dados\r\ntempo\r\nB distância\r\nvolume de dados\r\nC tempo\r\nvolume de dados\r\nD velocidade\r\ndistância\r\nE distância\r\ntempo",
+      "texto_limitado": false,
+      "conteudos": [
+        "Razão, proporção e escalas",
+        "Grandezas e unidades"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-142",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 142,
+      "recortes": [
+        {
+          "pagina": 16,
+          "bbox": [
+            281.305,
+            512.836,
+            545.505,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 142 \r\nUm artesão confeccionará um pingente conectando uma \r\npirâmide a um prisma, formando um novo poliedro. Para isso, \r\nutiliza uma pirâmide com 10 arestas, cuja base é congruente \r\nàs bases do prisma. Esses dois poliedros serão colados um ao \r\noutro, de forma a coincidirem as arestas da base da pirâmide \r\ncom as arestas de uma das bases do prisma.\r\nQuantas faces terá esse pingente?\r\nA 11\r\nB 13\r\nC 19\r\nD 21\r\nE 23",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria espacial"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-143",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 143,
+      "recortes": [
+        {
+          "pagina": 16,
+          "bbox": [
+            281.305,
+            35.141,
+            545.505,
+            511.836
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 143 \r\nUm jardim, cuja vista superior é o quadrado ABCD, será \r\nreformado para dar lugar a um novo jardim cuja vista superior \r\nseja a de um círculo. O jardim circular deverá conter a região \r\ndo jardim original e ter a menor área possível.\r\nPara viabilizar o projeto, foi feita a representação no plano \r\ncartesiano do jardim original, em que os eixos foram orientados \r\nnas direções sul-norte e oeste-leste e graduados em metro. \r\nOs pontos que correspondem aos vértices C e D do jardim original \r\nestão com suas coordenadas explicitadas, conforme figura.\r\nQual é a equação da circunferência que delimitará a região do \r\nnovo jardim?\r\nA x\r\n2 + y2 - 10 = 0\r\nB x\r\n2 + y2 - 8x - 8y + 22 = 0\r\nC x\r\n2 + y2 - 16x - 12y + 90 = 0\r\nD x\r\n2 + y2 - 12x - 10y + 56 = 0\r\nE x\r\n2 + y2 + 8x + 8y + 32 - 10 = 0",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria analítica",
+        "Geometria plana"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-144",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 144,
+      "recortes": [
+        {
+          "pagina": 17,
+          "bbox": [
+            26.192,
+            408.677,
+            286.392,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 144 \r\nO dono de uma loja de importados realizou o balanço das \r\nvendas realizadas no primeiro semestre deste ano. A tabela \r\napresenta a quantidade de tablets de um modelo vendido em \r\ncada mês desse período.\r\nMês Quantidade de tablets vendidos\r\nJaneiro 44\r\nFevereiro 56\r\nMarço 44\r\nAbril 48\r\nMaio 62\r\nJunho 52\r\nA mediana das quantidades mensais de tablets desse modelo \r\nvendidos no primeiro semestre é\r\nA 44.\r\nB 46.\r\nC 50.\r\nD 51.\r\nE 52.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Estatística",
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-145",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 145,
+      "recortes": [
+        {
+          "pagina": 17,
+          "bbox": [
+            26.192,
+            35.141,
+            286.392,
+            407.677
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 145 \r\nA bancada na cozinha de um imóvel tem um fogão cooktop \r\ne uma pia com torneira, conforme a figura.\r\nO proprietário do imóvel decidiu aumentar a distância, que é \r\nde 5 cm, entre o bojo da pia e o fogão para ampliar a área do \r\nretângulo sombreado, de modo que esta passe a ocupar 35% \r\nda área total da bancada. Para isso, colocará um bojo menor \r\nna pia.\r\nA distância entre o fogão e o bojo da pia deverá ser aumentada \r\nem quantos centímetros?\r\nA 21\r\nB 44\r\nC 49\r\nD 65\r\nE 70",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria plana",
+        "Porcentagem e matemática financeira"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-146",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 146,
+      "recortes": [
+        {
+          "pagina": 17,
+          "bbox": [
+            288.392,
+            347.649,
+            552.592,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 146 \r\nO gráfico apresenta a evolução das temperaturas máxima (Tmáx) \r\ne mínima (Tmín) em uma cidade ao longo dos primeiros 15 dias de \r\num mês.\r\nOs dias em que ocorreram a maior temperatura máxima e a \r\nmenor temperatura mínima foram, respectivamente,\r\nA 10 e 5.\r\nB 10 e 2.\r\nC 5 e 15.\r\nD 4 e 5.\r\nE 4 e 2.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-147",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 147,
+      "recortes": [
+        {
+          "pagina": 17,
+          "bbox": [
+            288.392,
+            35.141,
+            552.592,
+            346.649
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 147 \r\nUm adolescente, tendo em vista uma alimentação saudável, \r\nconsome diariamente 7,5 dL de leite durante 1 mês (30 dias). \r\nSabe-se que o preço de um litro de leite é R$ 1,98.\r\nDisponível em: www.infopedia.pt. \r\nAcesso em: 13 jun. 2012 (adaptado).\r\nNessas condições, o custo mensal com o consumo de leite desse \r\nadolescente é de\r\nA R$ 14,85.\r\nB R$ 22,50.\r\nC R$ 44,55.\r\nD R$ 148,50.\r\nE R$ 445,50.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Grandezas e unidades",
+        "Razão, proporção e escalas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-148",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 148,
+      "recortes": [
+        {
+          "pagina": 18,
+          "bbox": [
+            19.105,
+            284.174,
+            279.305,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 148 \r\nEm um jogo, o participante deve arremessar um disco sobre \r\num tabuleiro. Esse tabuleiro é formado por 4 círculos de raio \r\n10 cm, que se tangenciam, e a região de cor verde delimitada \r\npor eles, conforme figura. Os círculos estão dispostos de maneira \r\nque seus centros possam ser vértices de um quadrado.\r\nUma jogada é considerada válida somente se o centro do \r\ndisco cair sobre o tabuleiro. O participante vence apenas se o \r\ndisco cair inteiramente sobre um dos círculos.\r\nO criador desse jogo escolherá um valor inteiro para a \r\nmedida r do raio do disco, de maneira que a probabilidade de \r\nvitória em uma jogada válida seja inferior a 60%.\r\nUtilize 3 como aproximação para π.\r\nA medida mínima de r, em centímetro, a ser escolhida é\r\nA 2.\r\nB 4.\r\nC 5.\r\nD 6.\r\nE 8.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Probabilidade",
+        "Geometria plana"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-149",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 149,
+      "recortes": [
+        {
+          "pagina": 18,
+          "bbox": [
+            19.105,
+            35.141,
+            279.305,
+            283.174
+          ]
+        }
+      ],
+      "texto": "QUESTãO 149 \r\nPara diminuir custos com transporte, uma pessoa venderá \r\nseu carro à combustão para comprar um carro elétrico, entre \r\ndois modelos disponíveis. As especificações de consumo de \r\nenergia de cada um desses modelos são:\r\n• carro I: consumo de 20 MJ (megajoules) para percorrer \r\n48 km na cidade ou 32 km na estrada;\r\n• carro II: consumo de 25 MJ (megajoules) para percorrer \r\n50 km na cidade ou 45 km na estrada.\r\nEla comprará o carro que apresentar menor consumo de \r\nenergia para percorrer 3 000 km, sendo 1 200 km percorridos \r\nem trechos de cidade e 1 800 km em trechos de estrada.\r\nEla comprará o carro\r\nA I, pois o consumo de energia será de 81,25 MJ.\r\nB I, pois o consumo de energia será de 600 MJ.\r\nC I, pois o consumo de energia será de 1 625 MJ.\r\nD II, pois o consumo de energia será de 64 MJ.\r\nE II, pois o consumo de energia será de 1 600 MJ.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Razão, proporção e escalas",
+        "Grandezas e unidades"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-150",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 150,
+      "recortes": [
+        {
+          "pagina": 18,
+          "bbox": [
+            281.305,
+            460.094,
+            545.505,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 150 \r\nO deslocamento de carro entre duas cidades pode ser feito \r\npor dois trajetos, cujos comprimentos e velocidades médias \r\nnesses trajetos são:\r\n• I: 100 km e 50 km/h;\r\n• II: 120 km e 80 km/h.\r\nUma pessoa se deslocará de carro entre essas cidades \r\ne escolherá o trajeto que pode ser percorrido no menor tempo \r\nao adotar a respectiva velocidade média.\r\nEssa pessoa escolherá o trajeto\r\nA I, pois é o trajeto que apresenta o menor comprimento.\r\nB I, pois precisará de 30minutos para realizar esse deslocamento.\r\nC I, pois é o trajeto que apresenta a menor soma entre \r\ncomprimento e velocidade.\r\nD II, pois é o trajeto que apresenta a menor diferença entre \r\ncomprimento e velocidade.\r\nE II, pois precisará de 90minutos para realizar esse deslocamento.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Razão, proporção e escalas",
+        "Grandezas e unidades"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-151",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 151,
+      "recortes": [
+        {
+          "pagina": 18,
+          "bbox": [
+            281.305,
+            35.141,
+            545.505,
+            459.094
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 151 \r\nUma empresa foi fundada por 3 sócios, que combinaram que \r\niriam distribuir o lucro obtido ao final de 18meses. Essadistribuição \r\nserá feita em partes diretamente proporcionais ao investimento \r\nfeito por sócio e ao tempo em que cada um deles permanecer \r\ncomo sócio. Passados 6 meses da criação dessa empresa, o sócio \r\nque havia investido R$ 5 000,00 saiu da sociedade. Os outros \r\ndois sócios, um que investiu R$ 4 000,00 e o outro que investiu \r\nR$ 6 000,00, permaneceram os 18meses. Ao final desse período, \r\no lucro total de R$ 21 000,00 foi distribuído.\r\nA parte do lucro, em real, destinada ao sócio que saiu da \r\nsociedade foi\r\nA 1 000,00.\r\nB 2 333,33.\r\nC 3 000,00.\r\nD 3 620,70.\r\nE 7 000,00.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Razão, proporção e escalas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-152",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 152,
+      "recortes": [
+        {
+          "pagina": 19,
+          "bbox": [
+            26.192,
+            35.141,
+            286.392,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 152 \r\nUma empresa que produz sinalizadores realiza um teste de \r\nsegurança de seus produtos. Esse teste consiste em registrar \r\nem um plano cartesiano, com os eixos graduados em metro, \r\na trajetória parabólica do projétil lançado pelo sinalizador, \r\ne calcular os valores de dois parâmetros, D1 (distância entre o \r\nponto de lançamento e o ponto de altura máxima, em metro) \r\ne D2 (distância entre o ponto de lançamento e o ponto de \r\nexplosão, em metro), conforme representado na figura.\r\nO nível de segurança do sinalizador é classificado de 1 (nível \r\nmínimo) a 5 (nível máximo), segundo os valores apurados para \r\nD1 e D2, conforme os critérios apresentados na tabela.\r\nNível de segurança D1 D2\r\n1 D1 < 23 D2 < 23\r\n2 23 ≤ D1 < 25 D2 < 23\r\n3 23 ≤ D1 < 25 23 ≤ D2 < 25\r\n4 D1 ≥ 25 23 ≤ D2 < 25\r\n5 D1 ≥ 25 D2 ≥ 25\r\nEm um teste de segurança, a trajetória do projétil lançado \r\npor um sinalizador foi modelada pela função y = - 0,24x\r\n2 + 4,8x\r\ne apurou-se que k = 15.\r\nDe acordo com essa classificação, o nível de segurança desse \r\nsinalizador foi\r\nA 1.\r\nB 2.\r\nC 3.\r\nD 4.\r\nE 5.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Função de 2º grau",
+        "Geometria plana",
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-153",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 153,
+      "recortes": [
+        {
+          "pagina": 19,
+          "bbox": [
+            288.392,
+            381.937,
+            552.592,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 153 \r\nO quadro apresenta a classificação final dos 6 times que \r\ndisputaram um campeonato de futebol, com as informações \r\nparciais das quantidades de gols marcados e sofridos por \r\nesses times.\r\nPosição Time Gols marcados Gols sofridos\r\n1ª I 31 23\r\n2ª II 27 21\r\n3ª III 34 y\r\n4ª IV 22 26\r\n5ª V 26 22\r\n6ª VI x 28\r\nA média de gols marcados por time nesse campeonato \r\nfoi 25 e a mediana de gols sofridos foi 24.\r\nA soma x + y é igual a\r\nA 32.\r\nB 34.\r\nC 35.\r\nD 42.\r\nE 47.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Estatística",
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-154",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 154,
+      "recortes": [
+        {
+          "pagina": 19,
+          "bbox": [
+            288.392,
+            35.141,
+            552.592,
+            380.937
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 154 \r\nMarcos possui recursos em uma aplicação que rende 1% \r\nao mês a juros compostos. Quando o saldo dessa aplicação \r\nalcançar R$ 90 000,00, ele comprará um carro, cujas duas opções \r\nde pagamento são:\r\n• R$ 89 000,00, à vista, no ato da compra;\r\n• 3 parcelas mensais iguais, no valor de R$ 30 000,00 cada, \r\nsendo a primeira paga no ato da compra.\r\nO pagamento por esse carro será feito utilizando somente \r\nrecursos provenientes dessa aplicação, que serão resgatados nos \r\nmomentos apropriados e nas quantias necessárias. Ele escolherá \r\na opção de pagamento na qual, 2 meses após a compra do carro, \r\no saldo de sua aplicação seja o maior.\r\nAo final desses 2 meses, o saldo, em real, da aplicação de \r\nMarcos será\r\nA 1 000,00.\r\nB 1 010,00.\r\nC 1 020,10.\r\nD 1 509,00.\r\nE 1 824,09.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Porcentagem e matemática financeira"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-155",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 155,
+      "recortes": [
+        {
+          "pagina": 20,
+          "bbox": [
+            19.105,
+            516.598,
+            279.305,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 155 \r\nDepreciação é o processo de desvalorização de um bem \r\npatrimonial decorrente do uso ou desgaste natural ao longo do \r\ntempo. Um carro zero quilômetro é vendido por R$ 80 000,00 e, \r\nimediatamente após a venda, ao sair da concessionária, \r\njá desvaloriza 10%. A partir daí, há uma depreciação anual de 12%.\r\nQual expressão algébrica relaciona o valor V desse carro, em real, \r\ncom o tempo de uso t, em ano?\r\nA V = 72 000 · 0,88t\r\nB V = 72 000 · 0,12t\r\nC V = 80 000 · 0,78t\r\nD V = 80 000 · 0,22t\r\nE V = 80 000 · 0,12t",
+      "texto_limitado": false,
+      "conteudos": [
+        "Função exponencial e logaritmos",
+        "Porcentagem e matemática financeira"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-156",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 156,
+      "recortes": [
+        {
+          "pagina": 20,
+          "bbox": [
+            19.105,
+            301.931,
+            279.305,
+            515.598
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 156 \r\nUm estudante de biologia aprendeu que o diâmetro médio \r\nda mitocôndria, organela responsável pela respiração celular, \r\nmede 0,75 micrômetro (1 micrômetro equivale à milionésima \r\nparte de um metro).\r\nDisponível em: https://brasilescola.uol.com.br. \r\nAcesso em: 9 nov. 2022 (adaptado).\r\nPara ter uma ideia do quão pequena é a mitocôndria, o estudante \r\nconverteu a medida desse diâmetro para a unidade milímetro.\r\nA medida do diâmetro médio da mitocôndria, em milímetro, é\r\nA 7,5 × 10-1\r\nB 7,5 × 10-2\r\nC 7,5 × 10-4\r\nD 7,5 × 10-5\r\nE 7,5 × 10-7",
+      "texto_limitado": false,
+      "conteudos": [
+        "Grandezas e unidades",
+        "Números e operações"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-157",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 157,
+      "recortes": [
+        {
+          "pagina": 20,
+          "bbox": [
+            19.105,
+            35.141,
+            279.305,
+            300.931
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 157 \r\nNo momento do Big Bang, o Universo passou por um \r\ncrescimento enorme que durou menos de um trilionésimo de \r\nsegundo. Para se ter uma ideia desse tempo, um trilionésimo \r\né um número que pode ser representado por uma fração em \r\nque o numerador é 1 e o denominador é um número inteiro \r\niniciado por 1 seguido apenas de zeros.\r\nDisponível em: http://super.abril.com.br. \r\nAcesso em: 16 out. 2015.\r\nRepresentando um trilionésimo por uma fração, quantos zeros \r\napós o 1 do denominador existem nessa fração?\r\nA 9\r\nB 11\r\nC 12\r\nD 14\r\nE 15",
+      "texto_limitado": false,
+      "conteudos": [
+        "Números e operações"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-158",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 158,
+      "recortes": [
+        {
+          "pagina": 20,
+          "bbox": [
+            281.305,
+            238.648,
+            545.505,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 158 \r\nCinco candidatos, C1, C2, C3, C4 e C5, foram selecionados para \r\nocupar vagas para estagiários em uma empresa. Cada um deles \r\nfoi entrevistado pelos diretores D1, D2, D3, D4 e D5, dos cinco \r\ndepartamentos em que serão alocados. Nas entrevistas, \r\nos diretores atribuíram notas de 0 a 5 a cada entrevistado. \r\nAs notas nessas entrevistas estão dispostas em linhas e colunas, \r\nconforme a imagem, na qual a nota posicionada na linha i e na \r\ncoluna j representa a nota recebida pelo candidato Ci, atribuída \r\npelo diretor Dj. Por exemplo, a nota 4 circulada, que está na \r\nsegunda linha e na quarta coluna, corresponde à nota atribuída \r\nao candidato C2 pelo diretor D4.\r\nAo final das entrevistas, o diretor D1 escolherá como \r\nestagiário o candidato a quem atribuiu a maior nota; em seguida, \r\no diretor D2 escolherá como estagiário, dentre os restantes, \r\naquele a quem atribuiu a maior nota; e assim sucessivamente.\r\nO candidato a ser escolhido pelo diretor D5 é o\r\nA C1.\r\nB C2.\r\nC C3.\r\nD C4.\r\nE C5.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Matrizes",
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-159",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 159,
+      "recortes": [
+        {
+          "pagina": 20,
+          "bbox": [
+            281.305,
+            35.141,
+            545.505,
+            237.648
+          ]
+        }
+      ],
+      "texto": "QUESTãO 159 \r\nUma loja de roupas femininas vende apenas blusas e vestidos. \r\nO lucro é de R$ 10,00 em cada blusa e de R$ 30,00 em cada \r\nvestido, se estes forem comprados com dinheiro em espécie. \r\nContudo, o lucro é 10% menor em cada peça que for comprada \r\nutilizando-se um cartão de crédito para o pagamento. Nestemês \r\na loja conseguiu vender um total de 1 800 peças, sendo que \r\ntodas as blusas e apenas um terço dos vestidos vendidos foram \r\npagos com dinheiro.\r\nSe x é a quantidade de blusas vendidas, a expressão que \r\nrepresenta o lucro total obtido com as vendas do referido mês é\r\nA 21 600 - 2x\r\nB 48 600 - 18x\r\nC 50 400 - 18x\r\nD 52 200 - 19x\r\nE 54 000 - 20x",
+      "texto_limitado": false,
+      "conteudos": [
+        "Função de 1º grau",
+        "Porcentagem e matemática financeira"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-160",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 160,
+      "recortes": [
+        {
+          "pagina": 21,
+          "bbox": [
+            26.192,
+            283.748,
+            286.392,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 160 \r\nUm agricultor possui um terreno plano formado por \r\n4 canteiros, 3 em formato retangular, semelhantes entre si, \r\ne 1 em formato triangular, delimitado pelos 3 primeiros, \r\nconforme figura.\r\nOs maiores lados dos canteiros I e II medem 10 m e 8 m, \r\nrespectivamente, e a área do canteiro I mede 80 m2\r\n.\r\nQual é a diferença entre as medidas das áreas, em metro \r\nquadrado, dos canteiros II e III?\r\nA 16,00\r\nB 17,92\r\nC 20,00\r\nD 22,40\r\nE 28,00",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria plana",
+        "Razão, proporção e escalas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-161",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 161,
+      "recortes": [
+        {
+          "pagina": 21,
+          "bbox": [
+            26.192,
+            35.141,
+            286.392,
+            282.748
+          ]
+        },
+        {
+          "pagina": 21,
+          "bbox": [
+            288.392,
+            594.846,
+            552.592,
+            704.089
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 161 \r\nA diretora de uma creche coletou, das cadernetas \r\nde vacinação de cinco crianças, a informação sobre o número de \r\ndoses de vacinas aplicadas nos primeiros quatro semestres \r\nde vida. A seguir são apresentadas as sequências das quantidades \r\nde doses que cada criança recebeu no 1º, 2º, 3º e 4º semestres, \r\nrespectivamente:\r\n• criança I: 10, 5, 5, 5;\r\n• criança II: 12, 3, 5, 5;\r\n• criança III: 13, 4, 5, 4;\r\n• criança IV: 11, 5, 5, 3;\r\n• criança V: 13, 3, 7, 3.\r\nA diretora fará uma reunião com os pais das crianças dessa \r\ncreche com o objetivo de conscientizá-los da importância de \r\ncompletarem as doses de vacinas que faltam. Para ilustrar a \r\nimportância desse assunto, ela escolherá os dados de uma dessas \r\ncinco cadernetas para apresentar na reunião. Serão escolhidos \r\nos dados da caderneta de vacinação que apresentar a menor \r\nmédia semestral das quantidades de doses de vacinas aplicadas \r\nnos primeiros quatro semestres de vida dessas crianças.\nA caderneta que contém os dados a serem escolhidos pela \r\ndiretora para a reunião é a da criança\r\nA I.\r\nB II.\r\nC III.\r\nD IV.\r\nE V.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Estatística"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-162",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 162,
+      "recortes": [
+        {
+          "pagina": 21,
+          "bbox": [
+            288.392,
+            35.141,
+            552.592,
+            593.846
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 162 \r\nA Carga Tributária Bruta (CTB) é um índice utilizado por \r\nagências de pesquisas econômicas para orientar possíveis \r\ninvestidores. O gráfico ilustra os valores percentuais da \r\nCTB de um país em função do tempo t, em ano, sendo que \r\nt = 0 corresponde a 2021, t = 1 a 2022, t = 2 a 2023, e assim \r\nsucessivamente.\r\nCom base nesses dados, uma agência fez uma extrapolação \r\npara estimar o valor percentual da CTB para 2026, considerando \r\nque esse índice varia segundo uma função quadrática.\r\nO valor percentual da CTB estimado para 2026, obtido por essa \r\nagência, foi\r\nA 25,5.\r\nB 27,5.\r\nC 30,0.\r\nD 33,5.\r\nE 35,0.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Função de 2º grau",
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-163",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 163,
+      "recortes": [
+        {
+          "pagina": 22,
+          "bbox": [
+            19.105,
+            499.827,
+            279.305,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 163 \r\nUma padaria vende pizzas de calabresa e de frango. \r\nHá 3 funcionários nessa padaria: Ana, Carla e José. No sábado, \r\nAna vendeu 6 pizzas de calabresa e 15 de frango, tendo recebido \r\n780 reais por essas vendas; Carla vendeu 5 pizzas de calabresa \r\ne 8 de frango, pelas quais recebeu 470 reais; e José vendeu \r\n4 pizzas de calabresa, porém não anotou a quantidade de pizzas \r\nde frango que vendeu, mas sabe que recebeu um total de \r\n520 reais pela venda de pizzas.\r\nQual a quantidade total de pizzas que José vendeu nesse sábado?\r\nA 4\r\nB 5\r\nC 13\r\nD 14\r\nE 18",
+      "texto_limitado": false,
+      "conteudos": [
+        "Álgebra e sistemas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-164",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 164,
+      "recortes": [
+        {
+          "pagina": 22,
+          "bbox": [
+            19.105,
+            35.141,
+            279.305,
+            498.827
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 164 \r\nEm um tipo de mesa de bilhar, sem caçapas, cujo tampo \r\ntem o formato de um quadrado com 206 cm de lado e as bolas \r\ntêm 3 cm de raio, um jogador precisa dar uma tacada na bola \r\nbranca e fazê-la acertar a bola amarela, sem tocar em outra \r\nbola. Para isso, ele considerou uma trajetória poligonal que \r\na bola branca poderia percorrer, rebatendo em três lados \r\ndistintos da mesa, antes de acertar a bola amarela, conforme \r\nindicado na figura, apresentada fora de escala.\r\nQual deve ser a distância d, em centímetro, indicada na figura, \r\npara que a bola branca consiga acertar a bola amarela ao \r\npercorrer a trajetória considerada pelo jogador?\r\nA 40\r\nB 55\r\nC 58\r\nD 61\r\nE 70",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria plana"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-165",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 165,
+      "recortes": [
+        {
+          "pagina": 22,
+          "bbox": [
+            281.305,
+            35.141,
+            545.505,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 165 \r\nUma equipe de estudantes de engenharia decidiu construir \r\num modelo experimental de um foguete. Esse modelo tem \r\ninternamente um compartimento na forma de cilindro circular \r\nreto, que deve ser protegido externamente com uma manta, \r\nformando um novo cilindro circular reto com mesma altura, \r\ncomo indicado na figura.\r\nEssa equipe tem duas opções de material para a manta, \r\ncujas espessuras e preços estão apresentados no quadro.\r\nMaterial Espessura da \r\nmanta (cm)\r\nPreço \r\n(a cada 1 000 cm³)\r\nI 1,0 R$ 26,00\r\nII 2,0 R$ 12,00\r\nUtilize 3 como aproximação para π.\r\nA equipe terá menor custo na compra da manta cilíndrica se \r\noptar pelo material\r\nA I, apenas por apresentar a menor espessura.\r\nB I, pois apresenta um custo inferior ao do material II em R$ 6,60.\r\nC II, apenas por apresentar o menor preço por centímetro cúbico.\r\nD II, pois apresenta um custo inferior ao do material I em R$ 2,00.\r\nE II, pois apresenta um custo inferior ao do material I em R$ 5,40.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria espacial",
+        "Razão, proporção e escalas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-166",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 166,
+      "recortes": [
+        {
+          "pagina": 23,
+          "bbox": [
+            26.192,
+            353.477,
+            552.592,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 166 \r\nUma arquiteta elaborou um projeto para a construção de uma escola, cuja planta baixa está apresentada sobre uma malha \r\nquadriculada, conforme figura.\r\nPor questões orçamentárias, a direção dessa escola solicitou que o projeto fosse modificado, reduzindo em 25% a área real \r\ndo refeitório, que se encontra em destaque, de cor amarela, na figura.\r\nApós a reelaboração do projeto, a medida da área real do refeitório, em metro quadrado, será\r\nA 160.\r\nB 150.\r\nC 120.\r\nD 96.\r\nE 72.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria plana",
+        "Razão, proporção e escalas",
+        "Porcentagem e matemática financeira"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-167",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 167,
+      "recortes": [
+        {
+          "pagina": 23,
+          "bbox": [
+            26.192,
+            35.141,
+            552.592,
+            352.477
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 167 \r\nNo Brasil, datas são registradas no formato DD/MM, em que os primeiros dois dígitos codificam o dia do mês, e os dois \r\nseguintes, o mês do ano. Em alguns países, esses registros se dão no formato MM/DD, no qual se indica primeiro o mês do ano \r\ne depois o dia do mês. Por exemplo, a data 9 de maio é registrada, no Brasil, no formato 09/05, enquanto em alguns países, essa \r\nmesma data é registrada no formato 05/09.\r\nUm aplicativo gerará aleatoriamente uma data (dia e mês) de um ano não bissexto.\r\nQual é a probabilidade de que a data gerada tenha o mesmo registro nos dois formatos considerados?\r\nA 12\r\n365\r\nB 30\r\n365\r\nC 144\r\n365\r\nD 1\r\n12\r\nE 12\r\n30",
+      "texto_limitado": false,
+      "conteudos": [
+        "Probabilidade"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-168",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 168,
+      "recortes": [
+        {
+          "pagina": 24,
+          "bbox": [
+            19.105,
+            35.141,
+            279.305,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 168 \r\nUm jogo envolve blocos retangulares congruentes empilhados. \r\nA figura representa a configuração do empilhamento em uma \r\netapa do jogo, de forma que uma das faces de cada bloco está \r\nparalela ao plano a, que é perpendicular ao plano b da base. \r\nFaces verticais de mesma cor estão em um mesmo plano.\r\nA figura que representa a projeção ortogonal desse empilhamento \r\nsobre o plano a é\r\nA \r\nB \r\nC \r\nD \r\nE ",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria espacial"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-169",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 169,
+      "recortes": [
+        {
+          "pagina": 24,
+          "bbox": [
+            281.305,
+            35.141,
+            545.505,
+            704.089
+          ]
+        }
+      ],
+      "texto": "QUESTãO 169 \r\nUm teste, composto por 5 questões de múltipla escolha, \r\ncom 5 alternativas de resposta por questão, valendo 1 ponto \r\ncada questão, foi aplicado a candidatos de um concurso. \r\nEsses candidatos foram classificados em 6 grupos, de acordo \r\ncom suas notas nesse teste.\r\n• N0: candidatos com nota 0.\r\n• N1: candidatos com nota 1.\r\n• N2: candidatos com nota 2.\r\n• N3: candidatos com nota 3.\r\n• N4: candidatos com nota 4.\r\n• N5: candidatos com nota 5.\r\nTodos os candidatos marcaram uma única alternativa de \r\nresposta em cada questão.\r\nNo Gráfico 1, estão descritas as porcentagens com que \r\ncada grupo marcou cada alternativa de resposta na questão 1, \r\nficando ausentes as informações dos percentuais dos grupos \r\nN4 e N5, que marcaram a alternativa D.\r\nGráfico 1 – Porcentagens de escolhas de \r\nalternativas na questão 1, por grupo\r\nNo Gráfico 2, está apresentada a distribuição dos candidatos \r\npor grupo.\r\nGráfico 2 – Distribuição dos candidatos por grupo\r\nQual é o percentual de candidatos que acertou a questão 1?\r\nA 10%\r\nB 12%\r\nC 16%\r\nD 25%\r\nE 28%",
+      "texto_limitado": false,
+      "conteudos": [
+        "Porcentagem e matemática financeira",
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-170",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 170,
+      "recortes": [
+        {
+          "pagina": 25,
+          "bbox": [
+            26.192,
+            35.141,
+            552.592,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 170 \r\nA matemática britânica Hannah Fry explica o falso paradoxo de pessoas com a mesma nota média de atratividade em sites \r\nde relacionamento terem diferentes graus de popularidade. Segundo Fry, a popularidade de um usuário desse tipo de site não \r\nestá relacionada apenas à sua nota média de atratividade, mas também à dispersão das notas. Quanto maior o desvio padrão \r\nde suas notas, maior é a sua popularidade. Essas notas podem ser:\r\nDisponível em: www.ted.com. Acesso em: 16 maio 2015 (adaptado).\r\nOs gráficos a seguir apresentam as frequências relativas (variando de 0 a 1) de notas de atratividade dadas a 5 usuários de \r\num site de relacionamento.\r\nSegundo o critério apresentado por Hannah Fry, o usuário com maior popularidade é o\r\nA 1.\r\nB 2.\r\nC 3.\r\nD 4.\r\nE 5.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Estatística",
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-171",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 171,
+      "recortes": [
+        {
+          "pagina": 26,
+          "bbox": [
+            19.105,
+            35.141,
+            279.305,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 171 \r\nO tampo de uma mesa tem o formato da região de cor \r\namarela na figura. Essa região é obtida pela intersecção de \r\ntrês círculos com centros nos pontos A, B e C, respectivamente, \r\ne raios de medidas iguais a 1,20 m.\r\nPara cobrir essa mesa, pretende-se comprar uma toalha, \r\ncom a menor área possível, que cubra o tampo e o exceda em \r\npelo menos 20 cm ao longo de todo o seu contorno.\r\nEm uma loja há cinco modelos de toalhas:\r\nI. círculo com diâmetro de medida 1,60 m;\r\nII. círculo com diâmetro de medida 1,76 m;\r\nIII. quadrado com lados de medida 1,60 m;\r\nIV. quadrado com lados de medida 1,76 m;\r\nV. triângulo equilátero com lados de medida 1,60 m.\r\nUtilize 1,7 como aproximação para 3.\r\nO modelo a ser comprado é o\r\nA I.\r\nB II.\r\nC III.\r\nD IV.\r\nE V.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria plana"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-172",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 172,
+      "recortes": [
+        {
+          "pagina": 26,
+          "bbox": [
+            281.305,
+            358.312,
+            545.505,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 172 \r\nO volume de água armazenado em um reservatório é dado \r\npela soma do volume útil com o volume de reserva técnica. \r\nO volume de reserva técnica só pode ser utilizado após a água \r\ndo volume útil acabar.\r\nDisponível em: www2.sabesp.com.br. \r\nAcesso em: 2 dez. 2017 (adaptado).\r\nEm determinado momento, o reservatório de uma cidade \r\nconta com um volume útil de 480 milhões de metros cúbicos e \r\num volume de reserva técnica de 30 milhões de metros cúbicos. \r\nAo se calcular o consumo médio diário de água, concluiu-se que, \r\nem um cenário em que o reservatório não seja reabastecido, \r\ntodo o volume de água armazenado no reservatório seria \r\nutilizado em um período de 30 dias. Considerando-se esse cenário, \r\nestabeleceu-se a necessidade de redução do volume médio \r\ndiário de água fornecida atualmente de modo que, ao final \r\ndesse período de 30 dias, ainda restasse 25% do volume útil no \r\nreservatório, além do volume de reserva técnica.\r\nQual deve ser a redução do volume médio diário de água \r\nfornecida, em milhão de metros cúbicos, para atender ao que \r\nfoi estabelecido?\r\nA 5,25\r\nB 5,00\r\nC 4,25\r\nD 4,00\r\nE 3,00",
+      "texto_limitado": false,
+      "conteudos": [
+        "Porcentagem e matemática financeira",
+        "Razão, proporção e escalas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-173",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 173,
+      "recortes": [
+        {
+          "pagina": 26,
+          "bbox": [
+            281.305,
+            35.141,
+            545.505,
+            357.312
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 173 \r\nUm pai pretende pintar as quatro paredes e o teto do \r\nquarto de sua filha, o qual tem a forma de paralelepípedo reto \r\nretângulo, com uma porta e duas janelas de formato retangular. \r\nA porta tem dimensões de 1 m por 2,20 m; e as janelas, de 1,5 m \r\npor 1 m cada. Ele contrata um pintor e informa que a área a \r\nser pintada mede 41,7 m2. O pintor pede detalhes do quarto, \r\ne o pai informa as medidas da porta e das janelas, que não \r\nserão pintadas. Quanto às dimensões do quarto, a medida da \r\naltura é 2,8 m e a da largura é 3 m, mas o pai não se recorda \r\nda medida do comprimento do quarto.\r\nA medida do comprimento do quarto, em metro, é\r\nA 2,8.\r\nB 3,5.\r\nC 4,4.\r\nD 5,1.\r\nE 5,3.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria espacial",
+        "Geometria plana",
+        "Álgebra e sistemas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-174",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 174,
+      "recortes": [
+        {
+          "pagina": 27,
+          "bbox": [
+            26.192,
+            35.141,
+            552.592,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 174 \r\nO gráfico registra, sobre uma malha quadriculada, as quantidades de unidades habitacionais vendidas em um município, \r\nnos dois primeiros meses do ano, e a curva que fornece a estimativa E da quantidade de unidades vendidas nesse município, \r\npara o segundo semestre do mesmo ano, descrita pela função\r\nE(n) = 1 500 + 2 000 × log10 (1 + n), com 6 ≤ n ≤ 12,\r\nsendo n o número que identifica o mês. Por exemplo, a estimativa da quantidade de unidades vendidas ao longo do mês de \r\nagosto é E(8) = 1 500 + 2 000 × log10 (1 + 8).\r\nAo final do primeiro bimestre, calculou-se a média mensal de unidades vendidas nesse período e, para projetar o crescimento \r\ndas vendas nesse ano, estimou-se a média mensal de unidades habitacionais que serão vendidas no último bimestre desse ano \r\ncomparando-se essas duas médias.\r\nUtilize log10 12 = 1,079 e log10 13 = 1,114.\r\nEm quantas unidades a média de vendas estimada para o último bimestre superou a média calculada do primeiro bimestre?\r\nA 1 079\r\nB 1 193\r\nC 3 688\r\nD 10 000\r\nE 20 000",
+      "texto_limitado": false,
+      "conteudos": [
+        "Função exponencial e logaritmos",
+        "Estatística",
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-175",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 175,
+      "recortes": [
+        {
+          "pagina": 28,
+          "bbox": [
+            19.105,
+            35.141,
+            545.505,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 175 \r\nUma câmera P, com ângulo de visão de 90°, leva 30 segundos para se deslocar do ponto M ao ponto N, no sentido horário \r\ne em velocidade angular constante, sobre um trilho em formato de um quarto de circunferência, com 2 m de raio e centro no \r\nponto O. Ao iniciar o movimento, ela é ligada e inicia a captura da imagem do segmento OT, que é parte da semirreta s, que tem \r\norigem no ponto O e é perpendicular ao segmento OM, conforme os esquemas.\r\nA câmera é desligada no instante em que chega ao ponto N.\r\nO gráfico que descreve a relação entre o comprimento c, em metro, do segmento OT, e o tempo t, em segundo, durante o período \r\nem que a câmera fica ligada é\r\nA \r\nB \r\nC \r\nD \r\nE ",
+      "texto_limitado": false,
+      "conteudos": [
+        "Trigonometria",
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-176",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 176,
+      "recortes": [
+        {
+          "pagina": 29,
+          "bbox": [
+            26.192,
+            35.141,
+            286.392,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 176 \r\nA Figura 1 mostra a vista superior de um mobiliário de \r\ncozinha, que não pode ser desmembrado, montado na casa \r\nde um engenheiro.\r\nFigura 1: Vista superior do mobiliário\r\nEle mudará para um apartamento, cujo esboço de planta \r\nbaixa está dado na Figura 2, onde pretende instalar o mobiliário \r\nna nova cozinha.\r\nFigura 2: Planta baixa para reforma\r\nComo a cozinha do apartamento é muito pequena, decidiu \r\nampliá-la, avançando-a sobre as áreas da sala e do quarto, \r\nde modo a manter os formatos retangulares tanto da cozinha \r\nquanto do quarto, apenas o necessário para caber o mobiliário \r\nda Figura 1 na nova cozinha.\r\nApós essa reforma, as medidas das áreas, em metro quadrado, \r\nda sala e do quarto, serão\r\nA 9,75 e 37,50.\r\nB 9,75 e 16,00.\r\nC 19,00 e 10,75.\r\nD 19,75 e 10,00.\r\nE 2,00 e 3,75.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria plana"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-177",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 177,
+      "recortes": [
+        {
+          "pagina": 29,
+          "bbox": [
+            288.392,
+            299.522,
+            552.592,
+            703.979
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 177 \r\nNa história da arte brasileira, não há obra tão valiosa quanto \r\no Abaporu, criada em 1928 por Tarsila do Amaral. A figura \r\napresenta essa obra e suas dimensões originais.\r\nAMARAL, Tarsila do. Abaporu. Óleo sobre tela, 85 cm × 73 cm. Museu de \r\nArte Latino-Americana de Buenos Aires, Buenos Aires, 1928.\r\nUma editora pretende lançar um álbum de figurinhas com \r\nas obras de arte brasileira mais famosas e, entre elas, está essa \r\nobra de Tarsila do Amaral. O álbum tem um espaço destinado \r\npara colar a figurinha da obra Abaporu, em formato retangular, \r\ncuja área mede 62,05 cm2 e com dimensões proporcionais às \r\nda obra de arte original. Após a colagem, essa figurinha deve \r\npreencher totalmente o espaço a ela destinado.\r\nEssa obra será representada pela figurinha na escala\r\nA 1 : 2,5\r\nB 1 : 3,9\r\nC 1 : 5\r\nD 1 : 10\r\nE 1 : 100",
+      "texto_limitado": false,
+      "conteudos": [
+        "Razão, proporção e escalas",
+        "Geometria plana"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-178",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 178,
+      "recortes": [
+        {
+          "pagina": 29,
+          "bbox": [
+            288.392,
+            35.141,
+            552.592,
+            298.522
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 178 \r\nUma motocicleta tem duas rodas de tamanhos diferentes: \r\na dianteira, com diâmetro externo medindo 0,8 m e, a traseira, \r\ncujo diâmetro externo mede 0,6 m. Essa motocicleta foi \r\nconduzida por um percurso retilíneo de 3 600 m.\r\nUtilize 3 como aproximação para π.\r\nQuantos giros completos a roda traseira deu a mais que a \r\ndianteira quando a motocicleta concluiu esse percurso?\r\nA 500\r\nB 1 000\r\nC 1 500\r\nD 2 917\r\nE 5 833",
+      "texto_limitado": false,
+      "conteudos": [
+        "Geometria plana",
+        "Razão, proporção e escalas"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-179",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 179,
+      "recortes": [
+        {
+          "pagina": 30,
+          "bbox": [
+            19.105,
+            370.763,
+            545.505,
+            704.089
+          ]
+        }
+      ],
+      "texto": "QUESTãO 179 \r\nNo esquema estão representadas cinco cidades, P, Q, R, S e T, e todas as estradas que conectam as cidades P a Q e S a T. \r\nAs estradas que conectam as cidades Q a R e R a S foram omitidas no esquema, porém sabe-se que há mais estradas conectando \r\nQ a R do que R a S.\r\nSerá realizada uma viagem saindo da cidade P até a cidade T, passando pelas cidades Q, R e S, nessa ordem. Há um total \r\nde 30 possíveis rotas para fazer essa viagem.\r\nA quantidade de estradas que conectam a cidade Q à cidade R é\r\nA 30\r\n32 ×\r\nB 30\r\n32 +\r\nC 30\r\n2\r\nD 30 - (3 × 2)\r\nE 30 - (3 + 2)",
+      "texto_limitado": false,
+      "conteudos": [
+        "Análise combinatória"
+      ],
+      "revisado": true
+    },
+    {
+      "id": "2026-regular-180",
+      "prova": "2026-regular",
+      "ano": 2026,
+      "numero": 180,
+      "recortes": [
+        {
+          "pagina": 30,
+          "bbox": [
+            19.105,
+            35.141,
+            545.505,
+            369.763
+          ]
+        }
+      ],
+      "texto": "Q U EST Ã O 180 \r\nUm colchão deve ser adequado ao biotipo de cada pessoa, sendo confortável e ao mesmo tempo capaz de suportar o peso \r\ndo corpo. O quadro apresenta as opções recomendadas da densidade (D) do colchão para diversos biotipos, consideradas a \r\nmassa e a altura da pessoa. Caso existam duas opções de densidade recomendadas para um mesmo biotipo, a apresentada em \r\nnegrito indica a que é mais adequada.\r\nMassa\r\n(quilograma)\r\nAltura (metro)\r\nAté 1,50 1,51 a 1,60 1,61 a 1,70 1,71 a 1,80 1,81 a 1,90 Acima de 1,90\r\nAté 50 D-20 D-23 D-23 - - -\r\n51 a 60 D-23 D- 23 ou D-26 D- 26 ou D-28 D-28 - -\r\n61 a 70 D-26 D- 26 ou D-28 D- 26 ou D-28 D- 28 ou D-30 D-30 -\r\n71 a 80 - D-28 D- 28 ou D-30 D- 30 ou D-33 D- 30 ou D-33 D-33\r\n81 a 90 - - D-30 D- 30 ou D-33 D- 30 ou D-33 D- 33 ou D-36\r\n91 a 100 - - D-33 D-33 D-33 D-36\r\nDisponível em: www.inmetro.gov.br. Acesso em: 28 fev. 2012 (adaptado).\r\nUma pessoa com 71 kg de massa e 1,71 m de altura precisa adquirir um novo colchão.\r\nA densidade mais adequada de um colchão para essa pessoa é\r\nA D-26.\r\nB D-28.\r\nC D-30.\r\nD D-33.\r\nE D-36.",
+      "texto_limitado": false,
+      "conteudos": [
+        "Gráficos e tabelas"
+      ],
+      "revisado": true
     }
   ]
 }

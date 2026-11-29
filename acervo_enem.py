@@ -64,6 +64,8 @@ def normalizar(texto):
 
 # Sugestões auditáveis, não classificações oficiais do Inep.
 REGRAS={
+ 'Números e operações':r'numerador|denominador|representacao decimal|notacao cientifica',
+ 'Matrizes':r'\bmatriz\b|\bmatrizes\b',
  'Função de 1º grau':r'funcao (?:afim|linear)|primeiro grau|1.? grau|coeficiente angular|custo fixo|y\s*=\s*\d*\s*x\s*[+-]',
  'Função de 2º grau':r'parabol|quadratic|segundo grau|2.? grau|vertice.*funcao|\b[xyht]\s*[2²]\s*[+−–-]',
  'Função exponencial e logaritmos':r'exponencia|logarit|meia.vida|log\s*\(|(?:dobra|duplica|triplica) a cada',
@@ -170,12 +172,12 @@ def indexar_prova(prova,path):
         paginas={};cabecalhos=[]
         for i in range(len(doc)):
             page=doc[i];w,h=page.get_size();cx,cy,_,_=page.get_bbox()
-            text=page.get_textpage();finder=text.search('QUEST')
+            text=page.get_textpage();finder=text.search('Q')
             while True:
                 match=finder.get_next()
                 if match is None:break
-                start,count=match;fragment=text.get_text_range(start,min(28,text.count_chars()-start))
-                m=re.match(r'QUEST\s*Ã\s*O\s*(\d{3})\b',fragment,re.I)
+                start,count=match;fragment=text.get_text_range(start,min(60,text.count_chars()-start))
+                m=re.match(r'Q\s*U\s*E\s*S\s*T\s*Ã\s*O\s*(\d{3})\b',fragment,re.I)
                 if not m or not 136<=int(m[1])<=180:continue
                 x0,y0,x1,y1=text.get_charbox(start)
                 # Referências no texto não são títulos: títulos iniciam à esquerda da coluna.

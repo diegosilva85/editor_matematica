@@ -461,27 +461,28 @@ maximizada com filtros por ano, prova/aplicação, conteúdo e busca no texto ou
 número da questão. À direita são exibidas quatro questões por página de
 consulta, com rolagem, navegação, ampliação e acesso à página original.
 Ao lado de **Editar conteúdos**, cada questão exibe seu **Gabarito oficial**
-(A–E ou **Anulada**). Clicar nesse botão abre o PDF oficial do Inep. As 1.035
+(A–E ou **Anulada**). Clicar nesse botão abre o PDF oficial do Inep. As 1.080
 respostas estão incluídas no aplicativo e aparecem também offline; somente
 a abertura do endereço oficial exige internet. A associação considera ano,
 aplicação e caderno, e não é alterada pela revisão dos conteúdos.
 
-Os 23 PDFs de gabarito baixados ficam em `acervo_enem/gabaritos/`; o catálogo
+Os 24 PDFs de gabarito baixados ficam em `acervo_enem/gabaritos/`; o catálogo
 versionado `assets/enem/gabaritos.json` contém as respostas, fontes e hashes.
 Para refazer a extração dos arquivos locais, use
 `python importar_gabaritos_enem.py --indexar`. A opção `--descobrir` consulta
 os vínculos no portal e não substitui as respostas já indexadas.
 
-O catálogo contém **1.035 questões de matemática**, correspondentes a 23
-cadernos oficiais do Inep de **2015 a 2025**: aplicação regular e
+O catálogo contém **1.080 questões de matemática**, correspondentes a 24
+cadernos oficiais do Inep: de **2015 a 2025**, aplicação regular e
 reaplicação/PPL, além da 2ª aplicação de 2016, que é distinta da PPL.
 Não se repetem cadernos apenas por mudança de cor. A aplicação digital e a
-aplicação regional de 2025 não integram este recorte. A edição 2026 ainda não
-está incluída. O texto e as figuras permanecem como nos originais; os recortes
+aplicação regional de 2025 não integram este recorte. A **aplicação regular de
+2026** está incluída, com 45 questões, classificação revisada por conteúdo e
+gabarito oficial (questão 153 anulada no caderno amarelo). O texto e as figuras permanecem como nos originais; os recortes
 consideram páginas de uma/duas colunas e continuações. O caderno baixado é o
 original completo do dia, mas a janela indexa somente matemática (136–180).
 
-**Os conteúdos são sugestões automáticas, não classificações do Inep.** Uma
+**Os conteúdos são sugestões automáticas ou revisadas, não classificações do Inep.** Uma
 questão pode aparecer em mais de um conteúdo. Use **Editar conteúdos** para
 revisar; as correções ficam em `acervo_enem/conteudos.json`. Questões sem
 indícios suficientes ficam em **Matemática básica / a revisar**. As etiquetas
@@ -498,7 +499,8 @@ existentes em caso de falha. Falhas de conexão/certificado são informadas;
 a verificação TLS não é desativada pelo aplicativo. Os links oficiais e o
 índice estão versionados em `assets/enem/`. Para refazer o índice com os PDFs
 locais: `python importar_enem.py --baixar`. Para redescobrir os links de
-2015–2025: `python importar_enem.py --descobrir`.
+2015–2026: `python importar_enem.py --descobrir`. Reindexar preserva as
+classificações já revisadas no catálogo.
 
 Esta janela é um navegador do acervo; ainda não adiciona automaticamente uma
 questão do Enem a uma lista ou prova.

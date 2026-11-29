@@ -42,6 +42,11 @@ class InterfaceEnemTests(unittest.TestCase):
         w=self.w;w.ano.set('2016');w.trocar_ano()
         self.assertEqual(len(w.opcoes),4);self.assertEqual(len(w.resultados),135)
 
+    def test_filtro_2026(self):
+        w=self.w;w.ano.set('2026');w.trocar_ano()
+        self.assertEqual(len(w.resultados),45);self.assertEqual(len(w.opcoes),2)
+        w.mudar(99);self.assertEqual(len(w.slots),1)
+
     def test_selecao_persiste_filtros_e_limpa_apos_salvar(self):
         w=self.w;q=w.questoes[0];w.selecionar(q,True);w.selecionar(q,True)
         self.assertEqual(len(w.selecionadas),1)

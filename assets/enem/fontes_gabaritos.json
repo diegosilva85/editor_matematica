@@ -136,5 +136,11 @@
     "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D6_CD5.pdf",
     "fonte": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2025",
     "arquivo": "2025_GB_impresso_D6_CD5.pdf"
+  },
+  {
+    "prova": "2026-regular",
+    "fonte": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2026",
+    "arquivo": "2026_GB_impresso_D2_CD5.pdf",
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_GB_impresso_D2_CD5.pdf"
   }
 ]

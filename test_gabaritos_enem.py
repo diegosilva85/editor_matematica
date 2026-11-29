@@ -11,12 +11,12 @@ class GabaritosEnemTests(unittest.TestCase):
         fontes,questoes=carregar_acervo()
         gs=json.loads((ASSETS/'gabaritos.json').read_text(encoding='utf-8'))['provas']
         self.assertEqual(set(gs),{p['id'] for p in fontes})
-        self.assertEqual(len(questoes),1035)
+        self.assertEqual(len(questoes),1080)
         for q in questoes:
             self.assertIn(q['gabarito'],('A','B','C','D','E','Anulada'))
             self.assertEqual(q['gabarito'],gs[q['prova']]['respostas'][str(q['numero'])])
             self.assertTrue(q['gabarito_url'].startswith('https://download.inep.gov.br/'))
-        self.assertEqual(Counter(q['gabarito'] for q in questoes)['Anulada'],6)
+        self.assertEqual(Counter(q['gabarito'] for q in questoes)['Anulada'],7)
         for pid,g in gs.items():
             self.assertEqual(len(g['respostas']),45);self.assertEqual(len(g['sha256']),64)
             esperado=13 if pid in ('2015-ppl','2016-ppl') else 17 if pid=='2018-ppl' else 5

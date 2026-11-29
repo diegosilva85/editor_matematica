@@ -205,5 +205,14 @@
     "id": "2025-ppl",
     "arquivo": "2025_PV_impresso_D6_CD5.pdf",
     "sha256": "851a99e7802fab47256f050e755b5b24389dfc35bea3fe20176ac10a47bf09f2"
+  },
+  {
+    "id": "2026-regular",
+    "ano": 2026,
+    "aplicacao": "Aplicação regular",
+    "fonte": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2026",
+    "arquivo": "2026_PV_impresso_D2_CD5.pdf",
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_PV_impresso_D2_CD5.pdf",
+    "sha256": "5bbe113129239f10ab4c1533a73826067855b25e02fddad2096c4de82d1b640c"
   }
 ]

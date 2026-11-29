@@ -15,21 +15,21 @@ class AcervoEnemTests(unittest.TestCase):
     def setUp(self):self.fontes,self.questoes=carregar_acervo()
 
     def test_cobertura_completa_e_identificadores(self):
-        self.assertEqual(len(self.fontes),23);self.assertEqual(len(self.questoes),1035)
-        self.assertEqual(len({q['id'] for q in self.questoes}),1035)
+        self.assertEqual(len(self.fontes),24);self.assertEqual(len(self.questoes),1080)
+        self.assertEqual(len({q['id'] for q in self.questoes}),1080)
         for p in self.fontes:
             grupo=filtrar(self.questoes,prova=p['id'])
             self.assertEqual({q['numero'] for q in grupo},set(range(136,181)))
             self.assertTrue(p['url'].startswith('https://download.inep.gov.br/'))
             self.assertEqual(len(p['sha256']),64)
-        self.assertEqual({p['ano'] for p in self.fontes},set(range(2015,2026)))
+        self.assertEqual({p['ano'] for p in self.fontes},set(range(2015,2027)))
         self.assertIn('2016-segunda',{p['id'] for p in self.fontes})
 
     def test_recortes_e_conteudos_validos(self):
         for q in self.questoes:
             self.assertTrue(q['texto']);self.assertTrue(q['recortes'])
             self.assertTrue(set(q['conteudos'])<=set(CONTEUDOS))
-            headings=re.findall(r'quest\s*ã\s*o\s*(1[3-8]\d)\b',q['texto'],re.I)
+            headings=re.findall(r'q\s*u\s*e\s*s\s*t\s*ã\s*o\s*(1[3-8]\d)\b',q['texto'],re.I)
             self.assertEqual(headings,[str(q['numero'])],q['id'])
             for r in q['recortes']:
                 l,b,rr,t=r['bbox'];self.assertGreater(rr,l);self.assertGreater(t,b)
@@ -99,6 +99,17 @@ class AcervoEnemTests(unittest.TestCase):
         q=next(q for q in grupo if len(q['recortes'])>1)
         im=imagem_questao(q,p,500);self.assertGreater(im.height,100);self.assertGreater(im.width,400)
         im=imagem_questao(grupo[0],p,500,pagina_inteira=True);self.assertGreater(im.height,im.width)
+
+    def test_2026_classificacao_revisada_e_cabecalhos_espacados(self):
+        qs=filtrar(self.questoes,ano=2026)
+        self.assertEqual(len(qs),45)
+        self.assertTrue(all(q.get('revisado') for q in qs))
+        self.assertTrue(all(CONTEUDOS[-1] not in q['conteudos'] for q in qs))
+        self.assertEqual(next(q for q in qs if q['numero']==153)['gabarito'],'Anulada')
+        self.assertIn('Matrizes',next(q for q in qs if q['numero']==158)['conteudos'])
+        p=next(p for p in self.fontes if p['id']=='2026-regular')
+        if caminho_pdf(p).exists():
+            self.assertEqual(len(indexar_prova(p,caminho_pdf(p))),45)
 
 
 if __name__=='__main__':unittest.main()
